@@ -5,6 +5,12 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
+# Pretrained weights
+/pretrained/
+
+# External repository — tracked through revision and patch
+/third_party/hover_net/
+
 # Virtual environments
 .venv/
 venv/

@@ -1,0 +1,14 @@
+diff --git a/models/hovernet/targets.py b/models/hovernet/targets.py
+index d9466d9..f16f832 100755
+--- a/models/hovernet/targets.py
++++ b/models/hovernet/targets.py
+@@ -30,7 +30,8 @@ def gen_instance_hv_map(ann, crop_shape):
+     # re-cropping with fixed instance id map
+     crop_ann = cropping_center(fixed_ann, crop_shape)
+     # TODO: deal with 1 label warning
+-    crop_ann = morph.remove_small_objects(crop_ann, min_size=30)
++    # Preserve the original threshold: remove instances with fewer than 30 pixels.
++    crop_ann = morph.remove_small_objects(crop_ann, max_size=29)
+ 
+     x_map = np.zeros(orig_ann.shape[:2], dtype=np.float32)
+     y_map = np.zeros(orig_ann.shape[:2], dtype=np.float32)

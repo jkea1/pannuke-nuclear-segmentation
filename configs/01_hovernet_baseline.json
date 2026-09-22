@@ -1,0 +1,29 @@
+{
+  "experiment_id": "01",
+  "model": "hovernet",
+  "model_mode": "fast",
+  "variant": "baseline",
+  "seed": 42,
+  "deterministic": true,
+
+  "train_fold": 1,
+  "val_fold": 2,
+  "test_fold": 3,
+
+  "batch_size": 8,
+  "num_workers": 2,
+  "num_epochs": 50,
+
+  "optimizer": "adam",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0,
+  "scheduler": "none",
+  "freeze_encoder": false,
+
+  "amp": true,
+  "amp_init_scale": 64.0,
+  "augmentation": "none",
+
+  "pretrained_path": "pretrained/ImageNet-ResNet50-Preact_pytorch.tar",
+  "checkpoint_metric": "val_total_loss"
+}
