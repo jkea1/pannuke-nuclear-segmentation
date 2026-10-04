@@ -1,0 +1,45 @@
+{
+  "experiment_id": "05",
+  "model": "hovernet",
+  "model_mode": "fast",
+  "variant": "oversample_class4_w5_logitsce_heaug",
+  "seed": 42,
+  "deterministic": true,
+  "train_fold": 1,
+  "val_fold": 2,
+  "test_fold": 3,
+  "batch_size": 8,
+  "num_workers": 2,
+  "num_epochs": 50,
+  "optimizer": "adam",
+  "learning_rate": 0.0001,
+  "weight_decay": 0,
+  "scheduler": "none",
+  "freeze_encoder": false,
+  "amp": true,
+  "amp_init_scale": 64,
+  "ce_implementation": "logits",
+  "sampling": {
+    "strategy": "class_oversampling",
+    "class_id": 4,
+    "positive_weight": 5.0
+  },
+  "augmentation": {
+    "strategy": "geometry_he",
+    "geometry": {
+      "enabled": true,
+      "rotate90": true,
+      "horizontal_flip_p": 0.5,
+      "vertical_flip_p": 0.5
+    },
+    "stain": {
+      "enabled": true,
+      "p": 0.5,
+      "scale_range": [0.9, 1.1],
+      "tissue_od_threshold": 0.15,
+      "matrix": [[0.65, 0.70, 0.29], [0.07, 0.99, 0.11]]
+    }
+  },
+  "pretrained_path": "pretrained/ImageNet-ResNet50-Preact_pytorch.tar",
+  "checkpoint_metric": "val_total_loss"
+}

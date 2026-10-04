@@ -1,0 +1,2 @@
+patches,foreground_pixels,hv_mse_all,hv_mse_foreground,h_mae_foreground,v_mae_foreground,hv_msge_gt_present_patch_mean,msge_included_patches
+2722,12641497,0.018068889297753573,0.05591979655302693,0.15735416649592418,0.1573131122652303,0.22221654255799891,2548

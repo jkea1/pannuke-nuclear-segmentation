@@ -1,0 +1,20 @@
+{
+  "checkpoint": "/home/ea/projects/pannuke-nuclear-segmentation/outputs/checkpoints/11_hovernet_oversample_class4_w5_logitsce_extendedaug_cosine_tpce_cls4_w2_100ep_lr1e-4_bs8_seed42_best_tp_f1.pt",
+  "epoch": 65,
+  "fold": 3,
+  "region": "central_164x164",
+  "precision": "float32",
+  "matching": "class-agnostic strict IoU > 0.5",
+  "patches": [
+    {
+      "patch": 65,
+      "tissue": "Breast",
+      "gt_instances": 3,
+      "pred_instances": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "unmatched_prediction_ids": []
+    }
+  ]
+}

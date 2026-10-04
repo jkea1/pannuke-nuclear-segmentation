@@ -1,0 +1,82 @@
+{
+  "experiment_id": "09",
+  "model": "hovernet",
+  "model_mode": "fast",
+  "variant": "oversample_class4_w5_logitsce_extendedaug_cosine",
+  "seed": 42,
+  "deterministic": true,
+  "train_fold": 1,
+  "val_fold": 2,
+  "test_fold": 3,
+  "batch_size": 8,
+  "num_workers": 2,
+  "num_epochs": 100,
+  "optimizer": "adam",
+  "learning_rate": 0.0001,
+  "weight_decay": 0,
+  "scheduler": "cosine",
+  "freeze_encoder": false,
+  "amp": true,
+  "amp_init_scale": 64,
+  "ce_implementation": "logits",
+  "sampling": {
+    "strategy": "class_oversampling",
+    "class_id": 4,
+    "positive_weight": 5.0
+  },
+  "augmentation": {
+    "strategy": "geometry_he",
+    "geometry": {
+      "enabled": true,
+      "rotate90": true,
+      "horizontal_flip_p": 0.5,
+      "vertical_flip_p": 0.5
+    },
+    "stain": {
+      "enabled": true,
+      "p": 0.5,
+      "scale_range": [
+        0.9,
+        1.1
+      ],
+      "tissue_od_threshold": 0.15,
+      "matrix": [
+        [
+          0.65,
+          0.7,
+          0.29
+        ],
+        [
+          0.07,
+          0.99,
+          0.11
+        ]
+      ]
+    },
+    "appearance": {
+      "enabled": true,
+      "brightness_contrast_p": 0.3,
+      "brightness_range": [
+        0.9,
+        1.1
+      ],
+      "contrast_range": [
+        0.9,
+        1.1
+      ],
+      "blur_p": 0.1,
+      "noise_p": 0.1,
+      "blur_sigma_range": [
+        0.4,
+        0.8
+      ],
+      "noise_std_range": [
+        1.0,
+        3.0
+      ]
+    }
+  },
+  "pretrained_path": "pretrained/ImageNet-ResNet50-Preact_pytorch.tar",
+  "checkpoint_metric": "val_total_loss",
+  "min_learning_rate": 1e-06
+}

@@ -1,0 +1,57 @@
+{
+  "checkpoint": "/home/ea/projects/pannuke-nuclear-segmentation/outputs/checkpoints/11_hovernet_oversample_class4_w5_logitsce_extendedaug_cosine_tpce_cls4_w2_100ep_lr1e-4_bs8_seed42_best_tp_f1.pt",
+  "epoch": 65,
+  "fold": 3,
+  "region": "central_164x164",
+  "precision": "float32",
+  "matching": "class-agnostic strict IoU > 0.5",
+  "patches": [
+    {
+      "patch": 100,
+      "tissue": "Breast",
+      "gt_instances": 8,
+      "pred_instances": 8,
+      "tp": 5,
+      "fp": 3,
+      "fn": 3,
+      "unmatched_prediction_ids": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "patch": 2380,
+      "tissue": "Skin",
+      "gt_instances": 34,
+      "pred_instances": 29,
+      "tp": 22,
+      "fp": 7,
+      "fn": 12,
+      "unmatched_prediction_ids": [
+        11,
+        13,
+        15,
+        21,
+        22,
+        28,
+        29
+      ]
+    },
+    {
+      "patch": 1012,
+      "tissue": "Thyroid",
+      "gt_instances": 5,
+      "pred_instances": 8,
+      "tp": 4,
+      "fp": 4,
+      "fn": 1,
+      "unmatched_prediction_ids": [
+        3,
+        4,
+        5,
+        8
+      ]
+    }
+  ]
+}

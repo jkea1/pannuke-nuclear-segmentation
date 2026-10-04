@@ -7,9 +7,11 @@ from torch.utils.data import Dataset
 from .targets import build_hovernet_targets
 
 class PanNukeNuclearDataset(Dataset):
-    def __init__(self, image_path: str, mask_path: str):
+    def __init__(self, image_path: str, mask_path: str, augmentation=None):
         self.image_path = Path(image_path)
         self.mask_path = Path(mask_path)
+
+        self.augmentation = augmentation
 
         self.images = np.load(self.image_path, mmap_mode="r")
         self.masks = np.load(self.mask_path, mmap_mode="r")
@@ -27,13 +29,15 @@ class PanNukeNuclearDataset(Dataset):
         image = self.images[idx]
         mask = self.masks[idx]
 
+        if self.augmentation is not None:
+            image, mask = self.augmentation(image, mask)
+
         # Generate targets from the corresponding mask.
         np_map, hv_map, tp_map, instance_map = build_hovernet_targets(mask)
 
         # Image: HWC -> CHW, float32
         # Official HoVer-Net normalizes to [0, 1] internally.
-        image = image.astype(np.float32)
-        image = np.ascontiguousarray(np.transpose(image, (2, 0, 1)))
+        image = np.ascontiguousarray(image.astype(np.float32).transpose(2, 0, 1))
         image = torch.from_numpy(image)
 
         # HV: HWC -> CHW, preserving H and V channel order.

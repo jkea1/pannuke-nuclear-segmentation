@@ -1,0 +1,6 @@
+patch,tissue,bPQ,gt_instances,pred_instances,figure
+1434,Adrenal_gland,0.9553760985901787,5,5,Adrenal_gland_p1434_np_hv.png
+1148,Esophagus,0.9550826347316073,5,5,Esophagus_p1148_np_hv.png
+1736,Colon,0.9391531682644061,6,6,Colon_p1736_np_hv.png
+1630,Breast,0.9208836055110621,11,11,Breast_p1630_np_hv.png
+2194,Liver,0.9129825418444999,6,6,Liver_p2194_np_hv.png

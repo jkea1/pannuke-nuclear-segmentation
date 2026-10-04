@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "checkpoint": "/home/ea/projects/pannuke-nuclear-segmentation/outputs/checkpoints/11_hovernet_oversample_class4_w5_logitsce_extendedaug_cosine_tpce_cls4_w2_100ep_lr1e-4_bs8_seed42_best_tp_f1.pt",
+  "epoch": 65,
+  "split": "test",
+  "fold": 3,
+  "total_patches": 2722,
+  "region": "central_164x164",
+  "precision": "float32 inference, float64 MSE/MAE accumulation",
+  "batch_size": 8,
+  "foreground": "GT NP == 1; independent of predicted NP",
+  "torch_version": "2.11.0+cu128",
+  "msge_function": "models.hovernet.utils.msge_loss",
+  "msge_source_sha256": "373bcaaba23d14e6d683300879dde7aba9ec6605e75cef7aefc86a79a1e61994",
+  "aggregation": {
+    "mse_mae": "pooled pixel/channel errors, not tissue averages",
+    "msge": "official loss per patch, arithmetic mean over GT-foreground-present patches; excludes empty-GT patches"
+  },
+  "note": "MSGE uses the training loss function, but patch-wise averaging differs from a batch-averaged training loss. Test diagnostics are not for model selection.",
+  "evaluated_patches": 2722,
+  "metrics": {
+    "patches": 2722,
+    "foreground_pixels": 12641497,
+    "hv_mse_all": 0.018068889297753573,
+    "hv_mse_foreground": 0.05591979655302693,
+    "h_mae_foreground": 0.15735416649592418,
+    "v_mae_foreground": 0.1573131122652303,
+    "hv_msge_gt_present_patch_mean": 0.22221654255799891,
+    "msge_included_patches": 2548
+  }
+}

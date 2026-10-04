@@ -1,0 +1,639 @@
+[Fri Sep 25 12:18:46 2026] Linux version 6.18.33.2-microsoft-standard-WSL2 (root@f1bbfb02316b) (gcc (GCC) 13.2.0, GNU ld (GNU Binutils) 2.41) #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026
+[Fri Sep 25 12:18:46 2026] Command line: initrd=\initrd.img WSL_ROOT_INIT=1 panic=-1 nr_cpus=24 hv_utils.timesync_implicit=1 console=hvc0 debug pty.legacy_count=0 WSL_ENABLE_CRASH_DUMP=1
+[Fri Sep 25 12:18:46 2026] KERNEL supported cpus:
+[Fri Sep 25 12:18:46 2026]   Intel GenuineIntel
+[Fri Sep 25 12:18:46 2026]   AMD AuthenticAMD
+[Fri Sep 25 12:18:46 2026] BIOS-provided physical RAM map:
+[Fri Sep 25 12:18:46 2026] BIOS-e820: [mem 0x0000000000000000-0x000000000009ffff] usable
+[Fri Sep 25 12:18:46 2026] BIOS-e820: [mem 0x00000000000e0000-0x00000000000e0fff] reserved
+[Fri Sep 25 12:18:46 2026] BIOS-e820: [mem 0x0000000000100000-0x00000000001fffff] ACPI data
+[Fri Sep 25 12:18:46 2026] BIOS-e820: [mem 0x0000000000200000-0x00000000f7ffffff] usable
+[Fri Sep 25 12:18:46 2026] BIOS-e820: [mem 0x0000000100000000-0x00000008007fffff] usable
+[Fri Sep 25 12:18:46 2026] NX (Execute Disable) protection: active
+[Fri Sep 25 12:18:46 2026] APIC: Static calls initialized
+[Fri Sep 25 12:18:46 2026] DMI not present or invalid.
+[Fri Sep 25 12:18:46 2026] Hypervisor detected: Microsoft Hyper-V
+[Fri Sep 25 12:18:46 2026] Hyper-V: privilege flags low 0xae7f, high 0x3b8030, ext 0x42, hints 0x9a4e24, misc 0xe0bed7b2
+[Fri Sep 25 12:18:46 2026] Hyper-V: Nested features: 0x3e0101
+[Fri Sep 25 12:18:46 2026] Hyper-V: LAPIC Timer Frequency: 0xc3500
+[Fri Sep 25 12:18:46 2026] Hyper-V: Using hypercall for remote TLB flush
+[Fri Sep 25 12:18:46 2026] clocksource: hyperv_clocksource_tsc_page: mask: 0xffffffffffffffff max_cycles: 0x24e6a1710, max_idle_ns: 440795202120 ns
+[Fri Sep 25 12:18:46 2026] clocksource: hyperv_clocksource_msr: mask: 0xffffffffffffffff max_cycles: 0x24e6a1710, max_idle_ns: 440795202120 ns
+[Fri Sep 25 12:18:46 2026] tsc: Detected 3417.612 MHz processor
+[Fri Sep 25 12:18:46 2026] e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+[Fri Sep 25 12:18:46 2026] e820: remove [mem 0x000a0000-0x000fffff] usable
+[Fri Sep 25 12:18:46 2026] last_pfn = 0x800800 max_arch_pfn = 0x400000000
+[Fri Sep 25 12:18:46 2026] MTRR map: 5 entries (4 fixed + 1 variable; max 20), built from 8 variable MTRRs
+[Fri Sep 25 12:18:46 2026] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+[Fri Sep 25 12:18:46 2026] last_pfn = 0xf8000 max_arch_pfn = 0x400000000
+[Fri Sep 25 12:18:46 2026] Using GB pages for direct mapping
+[Fri Sep 25 12:18:46 2026] RAMDISK: [mem 0x04beb000-0x04e9ffff]
+[Fri Sep 25 12:18:46 2026] ACPI: Early table checksum verification disabled
+[Fri Sep 25 12:18:46 2026] ACPI: RSDP 0x00000000000E0000 000024 (v02 VRTUAL)
+[Fri Sep 25 12:18:46 2026] ACPI: XSDT 0x0000000000100000 000044 (v01 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[Fri Sep 25 12:18:46 2026] ACPI: FACP 0x0000000000101000 000114 (v06 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[Fri Sep 25 12:18:46 2026] ACPI: DSDT 0x00000000001011B8 01E11C (v02 MSFTVM DSDT01   00000001 INTL 20230628)
+[Fri Sep 25 12:18:46 2026] ACPI: FACS 0x0000000000101114 000040
+[Fri Sep 25 12:18:46 2026] ACPI: OEM0 0x0000000000101154 000064 (v01 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT 0x000000000011F2D4 000430 (v02 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[Fri Sep 25 12:18:46 2026] ACPI: APIC 0x000000000011F704 000108 (v04 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[Fri Sep 25 12:18:46 2026] ACPI: Reserving FACP table memory at [mem 0x101000-0x101113]
+[Fri Sep 25 12:18:46 2026] ACPI: Reserving DSDT table memory at [mem 0x1011b8-0x11f2d3]
+[Fri Sep 25 12:18:46 2026] ACPI: Reserving FACS table memory at [mem 0x101114-0x101153]
+[Fri Sep 25 12:18:46 2026] ACPI: Reserving OEM0 table memory at [mem 0x101154-0x1011b7]
+[Fri Sep 25 12:18:46 2026] ACPI: Reserving SRAT table memory at [mem 0x11f2d4-0x11f703]
+[Fri Sep 25 12:18:46 2026] ACPI: Reserving APIC table memory at [mem 0x11f704-0x11f80b]
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x00000000-0xf7ffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x100000000-0x8007fffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x800800000-0x9ffdfffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x1000000000-0xffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x10000000000-0x1ffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x20000000000-0x3ffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x40000000000-0x7ffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x80000000000-0xfffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x100000000000-0x1fffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x200000000000-0x3fffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x400000000000-0x7fffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x800000000000-0xffffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x1000000000000-0x1ffffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x2000000000000-0x3ffffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x4000000000000-0x7ffffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] ACPI: SRAT: Node 0 PXM 0 [mem 0x8000000000000-0xfffffffffffff] hotplug
+[Fri Sep 25 12:18:46 2026] NUMA: Node 0 [mem 0x00001000-0xf7ffffff] + [mem 0x100000000-0x8007fffff] -> [mem 0x00001000-0x8007fffff]
+[Fri Sep 25 12:18:46 2026] NODE_DATA(0) allocated [mem 0x8007de300-0x8007fffff]
+[Fri Sep 25 12:18:46 2026] Zone ranges:
+[Fri Sep 25 12:18:46 2026]   DMA32    [mem 0x0000000000001000-0x00000000ffffffff]
+[Fri Sep 25 12:18:46 2026]   Normal   [mem 0x0000000100000000-0x00000008007fffff]
+[Fri Sep 25 12:18:46 2026]   Device   empty
+[Fri Sep 25 12:18:46 2026] Movable zone start for each node
+[Fri Sep 25 12:18:46 2026] Early memory node ranges
+[Fri Sep 25 12:18:46 2026]   node   0: [mem 0x0000000000001000-0x000000000009ffff]
+[Fri Sep 25 12:18:46 2026]   node   0: [mem 0x0000000000200000-0x00000000f7ffffff]
+[Fri Sep 25 12:18:46 2026]   node   0: [mem 0x0000000100000000-0x00000008007fffff]
+[Fri Sep 25 12:18:46 2026] Initmem setup node 0 [mem 0x0000000000001000-0x00000008007fffff]
+[Fri Sep 25 12:18:46 2026] On node 0, zone DMA32: 1 pages in unavailable ranges
+[Fri Sep 25 12:18:46 2026] On node 0, zone DMA32: 352 pages in unavailable ranges
+[Fri Sep 25 12:18:46 2026] On node 0, zone Normal: 30720 pages in unavailable ranges
+[Fri Sep 25 12:18:46 2026] ACPI: PM-Timer IO Port: 0x408
+[Fri Sep 25 12:18:46 2026] ACPI: LAPIC_NMI (acpi_id[0x01] dfl dfl lint[0x1])
+[Fri Sep 25 12:18:46 2026] IOAPIC[0]: apic_id 24, version 17, address 0xfec00000, GSI 0-23
+[Fri Sep 25 12:18:46 2026] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[Fri Sep 25 12:18:46 2026] ACPI: Using ACPI (MADT) for SMP configuration information
+[Fri Sep 25 12:18:46 2026] TSC deadline timer available
+[Fri Sep 25 12:18:46 2026] CPU topo: Max. logical packages:   1
+[Fri Sep 25 12:18:46 2026] CPU topo: Max. logical dies:       1
+[Fri Sep 25 12:18:46 2026] CPU topo: Max. dies per package:   1
+[Fri Sep 25 12:18:46 2026] CPU topo: Max. threads per core:   2
+[Fri Sep 25 12:18:46 2026] CPU topo: Num. cores per package:    12
+[Fri Sep 25 12:18:46 2026] CPU topo: Num. threads per package:  24
+[Fri Sep 25 12:18:46 2026] CPU topo: Allowing 24 present CPUs plus 0 hotplug CPUs
+[Fri Sep 25 12:18:46 2026] random: crng init done
+[Fri Sep 25 12:18:46 2026] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+[Fri Sep 25 12:18:46 2026] PM: hibernation: Registered nosave memory: [mem 0x000a0000-0x001fffff]
+[Fri Sep 25 12:18:46 2026] PM: hibernation: Registered nosave memory: [mem 0xf8000000-0xffffffff]
+[Fri Sep 25 12:18:46 2026] [mem 0xf8000000-0xffffffff] available for PCI devices
+[Fri Sep 25 12:18:46 2026] Booting paravirtualized kernel on Hyper-V
+[Fri Sep 25 12:18:46 2026] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+[Fri Sep 25 12:18:46 2026] setup_percpu: NR_CPUS:8192 nr_cpumask_bits:24 nr_cpu_ids:24 nr_node_ids:1
+[Fri Sep 25 12:18:46 2026] percpu: Embedded 61 pages/cpu s212992 r8192 d28672 u262144
+[Fri Sep 25 12:18:46 2026] pcpu-alloc: s212992 r8192 d28672 u262144 alloc=1*2097152
+[Fri Sep 25 12:18:46 2026] pcpu-alloc: [0] 00 01 02 03 04 05 06 07 [0] 08 09 10 11 12 13 14 15 
+[Fri Sep 25 12:18:46 2026] pcpu-alloc: [0] 16 17 18 19 20 21 22 23 
+[Fri Sep 25 12:18:46 2026] Hyper-V: PV spinlocks enabled
+[Fri Sep 25 12:18:46 2026] PV qspinlock hash table entries: 256 (order: 0, 4096 bytes, linear)
+[Fri Sep 25 12:18:46 2026] Kernel command line: initrd=\initrd.img WSL_ROOT_INIT=1 panic=-1 nr_cpus=24 hv_utils.timesync_implicit=1 console=hvc0 debug pty.legacy_count=0 WSL_ENABLE_CRASH_DUMP=1
+[Fri Sep 25 12:18:46 2026] Unknown kernel command line parameters "WSL_ROOT_INIT=1 WSL_ENABLE_CRASH_DUMP=1", will be passed to user space.
+[Fri Sep 25 12:18:46 2026] printk: log buffer data + meta data: 262144 + 917504 = 1179648 bytes
+[Fri Sep 25 12:18:46 2026] Dentry cache hash table entries: 4194304 (order: 13, 33554432 bytes, linear)
+[Fri Sep 25 12:18:46 2026] Inode-cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+[Fri Sep 25 12:18:46 2026] software IO TLB: area num 32.
+[Fri Sep 25 12:18:46 2026] Fallback order for Node 0: 0 
+[Fri Sep 25 12:18:46 2026] Built 1 zonelists, mobility grouping on.  Total pages: 8357535
+[Fri Sep 25 12:18:46 2026] Policy zone: Normal
+[Fri Sep 25 12:18:46 2026] mem auto-init: stack:off, heap alloc:on, heap free:off
+[Fri Sep 25 12:18:46 2026] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=24, Nodes=1
+[Fri Sep 25 12:18:46 2026] ftrace: allocating 59125 entries in 232 pages
+[Fri Sep 25 12:18:46 2026] ftrace: allocated 232 pages with 4 groups
+[Fri Sep 25 12:18:46 2026] Dynamic Preempt: none
+[Fri Sep 25 12:18:46 2026] rcu: Preemptible hierarchical RCU implementation.
+[Fri Sep 25 12:18:46 2026] rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=24.
+[Fri Sep 25 12:18:46 2026] 	Trampoline variant of Tasks RCU enabled.
+[Fri Sep 25 12:18:46 2026] 	Rude variant of Tasks RCU enabled.
+[Fri Sep 25 12:18:46 2026] 	Tracing variant of Tasks RCU enabled.
+[Fri Sep 25 12:18:46 2026] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[Fri Sep 25 12:18:46 2026] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=24
+[Fri Sep 25 12:18:46 2026] RCU Tasks: Setting shift to 5 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=24.
+[Fri Sep 25 12:18:46 2026] RCU Tasks Rude: Setting shift to 5 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=24.
+[Fri Sep 25 12:18:46 2026] RCU Tasks Trace: Setting shift to 5 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=24.
+[Fri Sep 25 12:18:46 2026] Using NULL legacy PIC
+[Fri Sep 25 12:18:46 2026] NR_IRQS: 524544, nr_irqs: 616, preallocated irqs: 0
+[Fri Sep 25 12:18:46 2026] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[Fri Sep 25 12:18:46 2026] Console: colour dummy device 80x25
+[Fri Sep 25 12:18:46 2026] ACPI: Core revision 20250807
+[Fri Sep 25 12:18:46 2026] Failed to register legacy timer interrupt
+[Fri Sep 25 12:18:46 2026] APIC: Switch to symmetric I/O mode setup
+[Fri Sep 25 12:18:46 2026] x2apic enabled
+[Fri Sep 25 12:18:46 2026] APIC: Switched APIC routing to: physical x2apic
+[Fri Sep 25 12:18:46 2026] Hyper-V: Host Build 10.0.26100.9444-9-0
+[Fri Sep 25 12:18:46 2026] Hyper-V: enabling crash_kexec_post_notifiers
+[Fri Sep 25 12:18:46 2026] Hyper-V: Using IPI hypercalls
+[Fri Sep 25 12:18:46 2026] APIC: send_IPI() replaced with hv_send_ipi()
+[Fri Sep 25 12:18:46 2026] APIC: send_IPI_mask() replaced with hv_send_ipi_mask()
+[Fri Sep 25 12:18:46 2026] APIC: send_IPI_mask_allbutself() replaced with hv_send_ipi_mask_allbutself()
+[Fri Sep 25 12:18:46 2026] APIC: send_IPI_allbutself() replaced with hv_send_ipi_allbutself()
+[Fri Sep 25 12:18:46 2026] APIC: send_IPI_all() replaced with hv_send_ipi_all()
+[Fri Sep 25 12:18:46 2026] APIC: send_IPI_self() replaced with hv_send_ipi_self()
+[Fri Sep 25 12:18:46 2026] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x31434c2417b, max_idle_ns: 440795213033 ns
+[Fri Sep 25 12:18:46 2026] Calibrating delay loop (skipped), value calculated using timer frequency.. 6835.22 BogoMIPS (lpj=13670448)
+[Fri Sep 25 12:18:46 2026] x86/cpu: User Mode Instruction Prevention (UMIP) activated
+[Fri Sep 25 12:18:46 2026] CET detected: Indirect Branch Tracking enabled
+[Fri Sep 25 12:18:46 2026] Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
+[Fri Sep 25 12:18:46 2026] Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0
+[Fri Sep 25 12:18:46 2026] mitigations: Enabled attack vectors: user_kernel, user_user, guest_host, guest_guest, SMT mitigations: auto
+[Fri Sep 25 12:18:46 2026] Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl
+[Fri Sep 25 12:18:46 2026] Spectre V2 : Mitigation: Enhanced / Automatic IBRS
+[Fri Sep 25 12:18:46 2026] RETBleed: Mitigation: Enhanced IBRS
+[Fri Sep 25 12:18:46 2026] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[Fri Sep 25 12:18:46 2026] Spectre V2 : Spectre v2 / PBRSB-eIBRS: Retire a single CALL on VMEXIT
+[Fri Sep 25 12:18:46 2026] Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+[Fri Sep 25 12:18:46 2026] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[Fri Sep 25 12:18:46 2026] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[Fri Sep 25 12:18:46 2026] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[Fri Sep 25 12:18:46 2026] x86/fpu: Supporting XSAVE feature 0x800: 'Control-flow User registers'
+[Fri Sep 25 12:18:46 2026] x86/fpu: Supporting XSAVE feature 0x1000: 'Control-flow Kernel registers (KVM only)'
+[Fri Sep 25 12:18:46 2026] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[Fri Sep 25 12:18:46 2026] x86/fpu: xstate_offset[11]:  832, xstate_sizes[11]:   16
+[Fri Sep 25 12:18:46 2026] x86/fpu: xstate_offset[12]:  848, xstate_sizes[12]:   24
+[Fri Sep 25 12:18:46 2026] x86/fpu: Enabled xstate features 0x1807, context size is 872 bytes, using 'compacted' format.
+[Fri Sep 25 12:18:46 2026] Freeing SMP alternatives memory: 52K
+[Fri Sep 25 12:18:46 2026] pid_max: default: 32768 minimum: 301
+[Fri Sep 25 12:18:46 2026] LSM: initializing lsm=capability,landlock,yama,safesetid,selinux,ima
+[Fri Sep 25 12:18:46 2026] landlock: Up and running.
+[Fri Sep 25 12:18:46 2026] Yama: becoming mindful.
+[Fri Sep 25 12:18:46 2026] SELinux:  Initializing.
+[Fri Sep 25 12:18:46 2026] Mount-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[Fri Sep 25 12:18:46 2026] Mountpoint-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[Fri Sep 25 12:18:46 2026] smpboot: CPU0: 13th Gen Intel(R) Core(TM) i7-13700K (family: 0x6, model: 0xb7, stepping: 0x1)
+[Fri Sep 25 12:18:46 2026] Performance Events: unsupported CPU family 6 model 183 no PMU driver, software events only.
+[Fri Sep 25 12:18:46 2026] signal: max sigframe size: 1776
+[Fri Sep 25 12:18:46 2026] rcu: Hierarchical SRCU implementation.
+[Fri Sep 25 12:18:46 2026] rcu: 	Max phase no-delay instances is 1000.
+[Fri Sep 25 12:18:46 2026] Timer migration: 2 hierarchy levels; 8 children per group; 2 crossnode level
+[Fri Sep 25 12:18:46 2026] NMI watchdog: Perf NMI watchdog permanently disabled
+[Fri Sep 25 12:18:46 2026] smp: Bringing up secondary CPUs ...
+[Fri Sep 25 12:18:46 2026] smpboot: x86: Booting SMP configuration:
+[Fri Sep 25 12:18:46 2026] .... node  #0, CPUs:        #2  #4  #6  #8 #10 #12 #14 #16 #18 #20 #22  #1  #3  #5  #7  #9 #11 #13 #15 #17 #19 #21 #23
+[Fri Sep 25 12:18:46 2026] smp: Brought up 1 node, 24 CPUs
+[Fri Sep 25 12:18:46 2026] smpboot: Total of 24 processors activated (164045.37 BogoMIPS)
+[Fri Sep 25 12:18:46 2026] node 0 deferred pages initialised in 20ms
+[Fri Sep 25 12:18:46 2026] Memory: 32715572K/33430140K available (20176K kernel code, 3632K rwdata, 14820K rodata, 4852K init, 5648K bss, 700636K reserved, 0K cma-reserved)
+[Fri Sep 25 12:18:46 2026] devtmpfs: initialized
+[Fri Sep 25 12:18:46 2026] x86/mm: Memory block size: 128MB
+[Fri Sep 25 12:18:46 2026] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[Fri Sep 25 12:18:46 2026] posixtimers hash table entries: 16384 (order: 6, 262144 bytes, linear)
+[Fri Sep 25 12:18:46 2026] futex hash table entries: 8192 (524288 bytes on 1 NUMA nodes, total 512 KiB, linear).
+[Fri Sep 25 12:18:46 2026] pinctrl core: initialized pinctrl subsystem
+[Fri Sep 25 12:18:46 2026] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[Fri Sep 25 12:18:46 2026] DMA: preallocated 4096 KiB GFP_KERNEL pool for atomic allocations
+[Fri Sep 25 12:18:46 2026] DMA: preallocated 4096 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[Fri Sep 25 12:18:46 2026] audit: initializing netlink subsys (disabled)
+[Fri Sep 25 12:18:46 2026] audit: type=2000 audit(1790306325.000:1): state=initialized audit_enabled=0 res=1
+[Fri Sep 25 12:18:46 2026] thermal_sys: Registered thermal governor 'step_wise'
+[Fri Sep 25 12:18:46 2026] thermal_sys: Registered thermal governor 'user_space'
+[Fri Sep 25 12:18:46 2026] cpuidle: using governor ladder
+[Fri Sep 25 12:18:46 2026] cpuidle: using governor menu
+[Fri Sep 25 12:18:46 2026] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[Fri Sep 25 12:18:46 2026] dca service started, version 1.12.1
+[Fri Sep 25 12:18:46 2026] PCI: Fatal: No config space access function found
+[Fri Sep 25 12:18:46 2026] kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+[Fri Sep 25 12:18:46 2026] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[Fri Sep 25 12:18:46 2026] HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+[Fri Sep 25 12:18:46 2026] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[Fri Sep 25 12:18:46 2026] HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+[Fri Sep 25 12:18:46 2026] ACPI: Added _OSI(Module Device)
+[Fri Sep 25 12:18:46 2026] ACPI: Added _OSI(Processor Device)
+[Fri Sep 25 12:18:46 2026] ACPI: Added _OSI(Processor Aggregator Device)
+[Fri Sep 25 12:18:46 2026] ACPI: 1 ACPI AML tables successfully acquired and loaded
+[Fri Sep 25 12:18:46 2026] ACPI: Interpreter enabled
+[Fri Sep 25 12:18:46 2026] ACPI: PM: (supports S0 S5)
+[Fri Sep 25 12:18:46 2026] ACPI: Using IOAPIC for interrupt routing
+[Fri Sep 25 12:18:46 2026] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[Fri Sep 25 12:18:46 2026] PCI: Using E820 reservations for host bridge windows
+[Fri Sep 25 12:18:46 2026] ACPI: Enabled 1 GPEs in block 00 to 0F
+[Fri Sep 25 12:18:46 2026] iommu: Default domain type: Translated
+[Fri Sep 25 12:18:46 2026] iommu: DMA domain TLB invalidation policy: lazy mode
+[Fri Sep 25 12:18:46 2026] SCSI subsystem initialized
+[Fri Sep 25 12:18:46 2026] libata version 3.00 loaded.
+[Fri Sep 25 12:18:46 2026] pps_core: LinuxPPS API ver. 1 registered
+[Fri Sep 25 12:18:46 2026] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[Fri Sep 25 12:18:46 2026] PTP clock support registered
+[Fri Sep 25 12:18:46 2026] EDAC MC: Ver: 3.0.0
+[Fri Sep 25 12:18:46 2026] hv_vmbus: Vmbus version:5.3
+[Fri Sep 25 12:18:46 2026] hv_vmbus: Unknown GUID: 6e382d18-3336-4f4b-acc4-2b7703d4df4a
+[Fri Sep 25 12:18:46 2026] hv_vmbus: Unknown GUID: dde9cbc0-5060-4436-9448-ea1254a5d177
+[Fri Sep 25 12:18:46 2026] hv_vmbus: Unknown GUID: 6e382d18-3336-4f4b-acc4-2b7703d4df4a
+[Fri Sep 25 12:18:46 2026] NetLabel: Initializing
+[Fri Sep 25 12:18:46 2026] NetLabel:  domain hash size = 128
+[Fri Sep 25 12:18:46 2026] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[Fri Sep 25 12:18:46 2026] NetLabel:  unlabeled traffic allowed by default
+[Fri Sep 25 12:18:46 2026] PCI: Using ACPI for IRQ routing
+[Fri Sep 25 12:18:46 2026] PCI: System does not support PCI
+[Fri Sep 25 12:18:46 2026] vgaarb: loaded
+[Fri Sep 25 12:18:46 2026] clocksource: Switched to clocksource tsc-early
+[Fri Sep 25 12:18:46 2026] VFS: Disk quotas dquot_6.6.0
+[Fri Sep 25 12:18:46 2026] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[Fri Sep 25 12:18:46 2026] netfs: FS-Cache loaded
+[Fri Sep 25 12:18:46 2026] pnp: PnP ACPI init
+[Fri Sep 25 12:18:46 2026] pnp: PnP ACPI: found 1 devices
+[Fri Sep 25 12:18:46 2026] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[Fri Sep 25 12:18:46 2026] NET: Registered PF_INET protocol family
+[Fri Sep 25 12:18:46 2026] IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[Fri Sep 25 12:18:46 2026] tcp_listen_portaddr_hash hash table entries: 16384 (order: 6, 262144 bytes, linear)
+[Fri Sep 25 12:18:46 2026] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[Fri Sep 25 12:18:46 2026] TCP established hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[Fri Sep 25 12:18:46 2026] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[Fri Sep 25 12:18:46 2026] TCP: Hash tables configured (established 262144 bind 65536)
+[Fri Sep 25 12:18:46 2026] UDP hash table entries: 16384 (order: 8, 1048576 bytes, linear)
+[Fri Sep 25 12:18:46 2026] UDP-Lite hash table entries: 16384 (order: 8, 1048576 bytes, linear)
+[Fri Sep 25 12:18:46 2026] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[Fri Sep 25 12:18:46 2026] NET: Registered PF_XDP protocol family
+[Fri Sep 25 12:18:46 2026] PCI: CLS 0 bytes, default 64
+[Fri Sep 25 12:18:46 2026] PCI-DMA: Using software bounce buffering for IO (SWIOTLB)
+[Fri Sep 25 12:18:46 2026] software IO TLB: mapped [mem 0x00000000f4000000-0x00000000f8000000] (64MB)
+[Fri Sep 25 12:18:46 2026] RAPL PMU: API unit is 2^-32 Joules, 0 fixed counters, 10737418240 ms ovfl timer
+[Fri Sep 25 12:18:46 2026] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x31434c2417b, max_idle_ns: 440795213033 ns
+[Fri Sep 25 12:18:46 2026] Trying to unpack rootfs image as initramfs...
+[Fri Sep 25 12:18:46 2026] clocksource: Switched to clocksource tsc
+[Fri Sep 25 12:18:46 2026] Freeing initrd memory: 2772K
+[Fri Sep 25 12:18:46 2026] Initialise system trusted keyrings
+[Fri Sep 25 12:18:46 2026] Key type blacklist registered
+[Fri Sep 25 12:18:46 2026] workingset: timestamp_bits=36 max_order=23 bucket_order=0
+[Fri Sep 25 12:18:46 2026] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[Fri Sep 25 12:18:46 2026] fuse: init (API version 7.45)
+[Fri Sep 25 12:18:46 2026] SGI XFS with ACLs, security attributes, realtime, verbose warnings, quota, no debug enabled
+[Fri Sep 25 12:18:46 2026] 9p: Installing v9fs 9p2000 file system support
+[Fri Sep 25 12:18:46 2026] cryptd: max_cpu_qlen set to 1000
+[Fri Sep 25 12:18:46 2026] Key type asymmetric registered
+[Fri Sep 25 12:18:46 2026] Asymmetric key parser 'x509' registered
+[Fri Sep 25 12:18:46 2026] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 244)
+[Fri Sep 25 12:18:46 2026] io scheduler mq-deadline registered
+[Fri Sep 25 12:18:46 2026] io scheduler kyber registered
+[Fri Sep 25 12:18:46 2026] hv_vmbus: registering driver hv_pci
+[Fri Sep 25 12:18:46 2026] hv_pci c4b741f5-5582-4c98-8f8b-2e082933c396: PCI VMBus probing: Using version 0x10004
+[Fri Sep 25 12:18:46 2026] hv_pci c4b741f5-5582-4c98-8f8b-2e082933c396: PCI host bridge to bus 5582:00
+[Fri Sep 25 12:18:46 2026] pci_bus 5582:00: root bus resource [mem 0x9ffe00000-0x9ffe02fff window]
+[Fri Sep 25 12:18:46 2026] pci_bus 5582:00: No busn resource found for root bus, will use [bus 00-ff]
+[Fri Sep 25 12:18:46 2026] pci 5582:00:00.0: [1af4:1043] type 00 class 0x010000 conventional PCI endpoint
+[Fri Sep 25 12:18:46 2026] pci 5582:00:00.0: BAR 0 [mem 0x9ffe00000-0x9ffe00fff 64bit]
+[Fri Sep 25 12:18:46 2026] pci 5582:00:00.0: BAR 2 [mem 0x9ffe01000-0x9ffe01fff 64bit]
+[Fri Sep 25 12:18:46 2026] pci 5582:00:00.0: BAR 4 [mem 0x9ffe02000-0x9ffe02fff 64bit]
+[Fri Sep 25 12:18:46 2026] pci_bus 5582:00: busn_res: [bus 00-ff] end is updated to 00
+[Fri Sep 25 12:18:46 2026] pci 5582:00:00.0: BAR 0 [mem 0x9ffe00000-0x9ffe00fff 64bit]: assigned
+[Fri Sep 25 12:18:46 2026] pci 5582:00:00.0: BAR 2 [mem 0x9ffe01000-0x9ffe01fff 64bit]: assigned
+[Fri Sep 25 12:18:46 2026] pci 5582:00:00.0: BAR 4 [mem 0x9ffe02000-0x9ffe02fff 64bit]: assigned
+[Fri Sep 25 12:18:46 2026] hv_pci 9303f493-ed84-4555-b983-e79f22460a71: PCI VMBus probing: Using version 0x10004
+[Fri Sep 25 12:18:46 2026] hv_pci 9303f493-ed84-4555-b983-e79f22460a71: PCI host bridge to bus ed84:00
+[Fri Sep 25 12:18:46 2026] pci_bus ed84:00: No busn resource found for root bus, will use [bus 00-ff]
+[Fri Sep 25 12:18:46 2026] pci ed84:00:00.0: [1414:008e] type 00 class 0x030200 conventional PCI endpoint
+[Fri Sep 25 12:18:46 2026] pci_bus ed84:00: busn_res: [bus 00-ff] end is updated to 00
+[Fri Sep 25 12:18:46 2026] hv_pci 7bb1f010-91a7-4927-af53-8dd976465916: PCI VMBus probing: Using version 0x10004
+[Fri Sep 25 12:18:46 2026] hv_pci 7bb1f010-91a7-4927-af53-8dd976465916: PCI host bridge to bus 91a7:00
+[Fri Sep 25 12:18:46 2026] pci_bus 91a7:00: No busn resource found for root bus, will use [bus 00-ff]
+[Fri Sep 25 12:18:46 2026] pci 91a7:00:00.0: [1414:008e] type 00 class 0x030200 conventional PCI endpoint
+[Fri Sep 25 12:18:46 2026] pci_bus 91a7:00: busn_res: [bus 00-ff] end is updated to 00
+[Fri Sep 25 12:18:46 2026] ioatdma: Intel(R) QuickData Technology Driver 5.00
+[Fri Sep 25 12:18:46 2026] virtio-pci 5582:00:00.0: enabling device (0000 -> 0002)
+[Fri Sep 25 12:18:46 2026] Serial: 8250/16550 driver, 8 ports, IRQ sharing enabled
+[Fri Sep 25 12:18:46 2026] Linux agpgart interface v0.103
+[Fri Sep 25 12:18:46 2026] ACPI: bus type drm_connector registered
+[Fri Sep 25 12:18:46 2026] printk: legacy console [hvc0] enabled
+[Fri Sep 25 12:18:46 2026] brd: module loaded
+[Fri Sep 25 12:18:46 2026] loop: module loaded
+[Fri Sep 25 12:18:46 2026] Loading iSCSI transport class v2.0-870.
+[Fri Sep 25 12:18:46 2026] rdac: device handler registered
+[Fri Sep 25 12:18:46 2026] Microchip SmartPQI Driver (v2.1.34-035)
+[Fri Sep 25 12:18:46 2026] VMware PVSCSI driver - version 1.0.7.0-k
+[Fri Sep 25 12:18:46 2026] hv_vmbus: registering driver hv_storvsc
+[Fri Sep 25 12:18:46 2026] PPP generic driver version 2.4.2
+[Fri Sep 25 12:18:46 2026] scsi host0: storvsc_host_t
+[Fri Sep 25 12:18:46 2026] VMware vmxnet3 virtual NIC driver - version 1.9.0.0-k-NAPI
+[Fri Sep 25 12:18:46 2026] hv_vmbus: registering driver hv_netvsc
+[Fri Sep 25 12:18:46 2026] Fusion MPT base driver 3.04.20
+[Fri Sep 25 12:18:46 2026] Copyright (c) 1999-2008 LSI Corporation
+[Fri Sep 25 12:18:46 2026] Fusion MPT SPI Host driver 3.04.20
+[Fri Sep 25 12:18:46 2026] Fusion MPT SAS Host driver 3.04.20
+[Fri Sep 25 12:18:46 2026] Fusion MPT misc device (ioctl) driver 3.04.20
+[Fri Sep 25 12:18:46 2026] mptctl: Registered with Fusion MPT base driver
+[Fri Sep 25 12:18:46 2026] mptctl: /dev/mptctl @ (major,minor=10,220)
+[Fri Sep 25 12:18:46 2026] i8042: PNP: No PS/2 controller found.
+[Fri Sep 25 12:18:46 2026] hv_vmbus: registering driver hyperv_keyboard
+[Fri Sep 25 12:18:46 2026] rtc_cmos 00:00: RTC can wake from S4
+[Fri Sep 25 12:18:46 2026] rtc_cmos 00:00: registered as rtc0
+[Fri Sep 25 12:18:46 2026] rtc_cmos 00:00: setting system clock to 2026-09-25T03:18:45 UTC (1790306325)
+[Fri Sep 25 12:18:46 2026] rtc_cmos 00:00: alarms up to one month, 114 bytes nvram
+[Fri Sep 25 12:18:46 2026] device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+[Fri Sep 25 12:18:46 2026] device-mapper: uevent: version 1.0.3
+[Fri Sep 25 12:18:46 2026] device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+[Fri Sep 25 12:18:46 2026] intel_pstate: CPU model not supported
+[Fri Sep 25 12:18:46 2026] hv_utils: Registering HyperV Utility Driver
+[Fri Sep 25 12:18:46 2026] hv_vmbus: registering driver hv_utils
+[Fri Sep 25 12:18:46 2026] hv_vmbus: registering driver hv_balloon
+[Fri Sep 25 12:18:46 2026] hv_vmbus: registering driver dxgkrnl
+[Fri Sep 25 12:18:46 2026] hv_utils: TimeSync IC version 4.0
+[Fri Sep 25 12:18:46 2026] hv_balloon: Using Dynamic Memory protocol version 2.0
+[Fri Sep 25 12:18:46 2026] Free page reporting enabled
+[Fri Sep 25 12:18:46 2026] hv_balloon: Cold memory discard hint enabled with order 9
+[Fri Sep 25 12:18:46 2026] drop_monitor: Initializing network drop monitor service
+[Fri Sep 25 12:18:46 2026] NET: Registered PF_INET6 protocol family
+[Fri Sep 25 12:18:46 2026] Segment Routing with IPv6
+[Fri Sep 25 12:18:46 2026] In-situ OAM (IOAM) with IPv6
+[Fri Sep 25 12:18:46 2026] NET: Registered PF_PACKET protocol family
+[Fri Sep 25 12:18:46 2026] 9pnet: Installing 9P2000 support
+[Fri Sep 25 12:18:46 2026] NET: Registered PF_VSOCK protocol family
+[Fri Sep 25 12:18:46 2026] hv_vmbus: registering driver hv_sock
+[Fri Sep 25 12:18:46 2026] IPI shorthand broadcast: enabled
+[Fri Sep 25 12:18:46 2026] scsi 0:0:0:0: Direct-Access     Msft     Virtual Disk     1.0  PQ: 0 ANSI: 5
+[Fri Sep 25 12:18:46 2026] scsi 0:0:0:1: Direct-Access     Msft     Virtual Disk     1.0  PQ: 0 ANSI: 5
+[Fri Sep 25 12:18:46 2026] sched_clock: Marking stable (196312362, 1863262)->(214946514, -16770890)
+[Fri Sep 25 12:18:46 2026] registered taskstats version 1
+[Fri Sep 25 12:18:46 2026] Loading compiled-in X.509 certificates
+[Fri Sep 25 12:18:46 2026] Demotion targets for Node 0: null
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:0: Attached scsi generic sg0 type 0
+[Fri Sep 25 12:18:46 2026] ima: No TPM chip found, activating TPM-bypass!
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:0: [sda] 730960 512-byte logical blocks: (374 MB/357 MiB)
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:1: Attached scsi generic sg1 type 0
+[Fri Sep 25 12:18:46 2026] ima: Allocated hash algorithm: sha256
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:1: [sdb] 326464 512-byte logical blocks: (167 MB/159 MiB)
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:1: [sdb] Write Protect is on
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:1: [sdb] Mode Sense: 0f 00 80 00
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:1: [sdb] Write cache: disabled, read cache: enabled, doesn't support DPO or FUA
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:0: [sda] Write Protect is on
+[Fri Sep 25 12:18:46 2026] ima: No architecture policies found
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:0: [sda] Mode Sense: 0f 00 80 00
+[Fri Sep 25 12:18:46 2026] RAS: Correctable Errors collector initialized.
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:0: [sda] Write cache: disabled, read cache: enabled, doesn't support DPO or FUA
+[Fri Sep 25 12:18:46 2026] clk: Disabling unused clocks
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:1: [sdb] Attached SCSI disk
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:0: [sda] Attached SCSI disk
+[Fri Sep 25 12:18:46 2026] Freeing unused decrypted memory: 2028K
+[Fri Sep 25 12:18:46 2026] Freeing unused kernel image (initmem) memory: 4852K
+[Fri Sep 25 12:18:46 2026] Write protecting the kernel read-only data: 36864k
+[Fri Sep 25 12:18:46 2026] Freeing unused kernel image (text/rodata gap) memory: 300K
+[Fri Sep 25 12:18:46 2026] Freeing unused kernel image (rodata/data gap) memory: 1564K
+[Fri Sep 25 12:18:46 2026] Run /init as init process
+[Fri Sep 25 12:18:46 2026]   with arguments:
+[Fri Sep 25 12:18:46 2026]     /init
+[Fri Sep 25 12:18:46 2026]   with environment:
+[Fri Sep 25 12:18:46 2026]     HOME=/
+[Fri Sep 25 12:18:46 2026]     TERM=linux
+[Fri Sep 25 12:18:46 2026]     WSL_ROOT_INIT=1
+[Fri Sep 25 12:18:46 2026]     WSL_ENABLE_CRASH_DUMP=1
+[Fri Sep 25 12:18:46 2026] WSL (1 - ): WSL version 2.7.11.0
+[Fri Sep 25 12:18:46 2026] scsi 0:0:0:2: Direct-Access     Msft     Virtual Disk     1.0  PQ: 0 ANSI: 5
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:2: Attached scsi generic sg2 type 0
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:2: [sdc] 16777224 512-byte logical blocks: (8.59 GB/8.00 GiB)
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:2: [sdc] 4096-byte physical blocks
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:2: [sdc] Write Protect is off
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:2: [sdc] Mode Sense: 0f 00 00 00
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:2: [sdc] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[Fri Sep 25 12:18:46 2026] sd 0:0:0:2: [sdc] Attached SCSI disk
+[Fri Sep 25 12:18:46 2026] EXT4-fs (sda): mounted filesystem 00000000-0000-0000-0000-000000000000 ro without journal. Quota mode: none.
+[Fri Sep 25 12:18:46 2026] EXT4-fs (sdb): mounted filesystem 00000000-0000-0000-0000-000000000000 ro without journal. Quota mode: none.
+[Fri Sep 25 12:18:46 2026] tun: Universal TUN/TAP device driver, 1.6
+[Fri Sep 25 12:18:46 2026] Adding 8388608k swap on /dev/sdc.  Priority:-2 extents:1 across:8388608k 
+[Fri Sep 25 12:18:46 2026] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[Fri Sep 25 12:18:46 2026] Bridge firewalling registered
+[Fri Sep 25 12:18:47 2026] hv_pci 3807d86b-b444-42fe-b9b0-a07ffe18d38a: PCI VMBus probing: Using version 0x10004
+[Fri Sep 25 12:18:47 2026] hv_pci 3807d86b-b444-42fe-b9b0-a07ffe18d38a: PCI host bridge to bus b444:00
+[Fri Sep 25 12:18:47 2026] pci_bus b444:00: root bus resource [mem 0xc00000000-0xe00001fff window]
+[Fri Sep 25 12:18:47 2026] pci_bus b444:00: No busn resource found for root bus, will use [bus 00-ff]
+[Fri Sep 25 12:18:47 2026] pci b444:00:00.0: [1af4:105a] type 00 class 0x088000 conventional PCI endpoint
+[Fri Sep 25 12:18:47 2026] pci b444:00:00.0: BAR 0 [mem 0xe00000000-0xe00000fff 64bit]
+[Fri Sep 25 12:18:47 2026] pci b444:00:00.0: BAR 2 [mem 0xe00001000-0xe00001fff 64bit]
+[Fri Sep 25 12:18:47 2026] pci b444:00:00.0: BAR 4 [mem 0xc00000000-0xdffffffff 64bit]
+[Fri Sep 25 12:18:47 2026] pci_bus b444:00: busn_res: [bus 00-ff] end is updated to 00
+[Fri Sep 25 12:18:47 2026] pci b444:00:00.0: BAR 4 [mem 0xc00000000-0xdffffffff 64bit]: assigned
+[Fri Sep 25 12:18:47 2026] pci b444:00:00.0: BAR 0 [mem 0xe00000000-0xe00000fff 64bit]: assigned
+[Fri Sep 25 12:18:47 2026] pci b444:00:00.0: BAR 2 [mem 0xe00001000-0xe00001fff 64bit]: assigned
+[Fri Sep 25 12:18:47 2026] virtio-pci b444:00:00.0: enabling device (0000 -> 0002)
+[Fri Sep 25 12:18:47 2026] virtiofs virtio1: discovered new tag: wslg
+[Fri Sep 25 12:18:47 2026] virtiofs virtio1: Cache len: 0x200000000 @ 0xc00000000
+[Fri Sep 25 12:18:47 2026] scsi 0:0:0:3: Direct-Access     Msft     Virtual Disk     1.0  PQ: 0 ANSI: 5
+[Fri Sep 25 12:18:47 2026] sd 0:0:0:3: Attached scsi generic sg3 type 0
+[Fri Sep 25 12:18:47 2026] sd 0:0:0:3: [sdd] 2147483648 512-byte logical blocks: (1.10 TB/1.00 TiB)
+[Fri Sep 25 12:18:47 2026] sd 0:0:0:3: [sdd] 4096-byte physical blocks
+[Fri Sep 25 12:18:47 2026] sd 0:0:0:3: [sdd] Write Protect is off
+[Fri Sep 25 12:18:47 2026] sd 0:0:0:3: [sdd] Mode Sense: 0f 00 00 00
+[Fri Sep 25 12:18:47 2026] sd 0:0:0:3: [sdd] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[Fri Sep 25 12:18:47 2026] sd 0:0:0:3: [sdd] Attached SCSI disk
+[Fri Sep 25 12:18:48 2026] EXT4-fs (sdd): 8 orphan inodes deleted
+[Fri Sep 25 12:18:48 2026] EXT4-fs (sdd): recovery complete
+[Fri Sep 25 12:18:48 2026] EXT4-fs (sdd): mounted filesystem cb45ae4a-32db-4cd9-9ea7-32d1496e7621 r/w with ordered data mode. Quota mode: none.
+[Fri Sep 25 12:18:49 2026] misc dxg: dxgk: dxgkio_is_feature_enabled: Ioctl failed: -22
+[Fri Sep 25 12:18:49 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 12:18:49 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 12:18:49 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 12:18:49 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -2
+[Fri Sep 25 12:18:49 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 12:18:49 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 12:18:49 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 12:18:49 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -2
+[Fri Sep 25 12:18:49 2026] systemd-journald[43]: Collecting audit messages is disabled.
+[Fri Sep 25 12:18:49 2026] systemd-journald[43]: Received client request to flush runtime journal.
+[Fri Sep 25 12:18:49 2026] systemd-journald[43]: File /var/log/journal/3239d78335314a3ba616ee3fee69decf/system.journal corrupted or uncleanly shut down, renaming and replacing.
+[Fri Sep 25 12:18:49 2026] kvm_intel: Using Hyper-V Enlightened VMCS
+[Fri Sep 25 12:18:49 2026] vmentry_ctrl unsupported with eVMCS: 0x100000
+[Fri Sep 25 12:18:49 2026] vmexit_ctrl unsupported with eVMCS: 0x10000000
+[Fri Sep 25 12:18:49 2026] intel_rapl_msr: PL4 support detected.
+[Fri Sep 25 12:18:50 2026] TCP: eth0: Driver has suspect GRO implementation, TCP performance may be compromised.
+[Fri Sep 25 12:18:52 2026] WSL (244) ERROR: CheckConnection: getaddrinfo() failed: -5
+[Fri Sep 25 12:19:34 2026] hv_balloon: Max. dynamic memory size: 32648 MB
+[Fri Sep 25 12:25:57 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 12:25:57 2026] ------------[ cut here ]------------
+[Fri Sep 25 12:25:57 2026] memcpy: detected field-spanning write (size 4) of single field "current_pos" at drivers/hv/dxgkrnl/dxgvmbus.c:3095 (size 0)
+[Fri Sep 25 12:25:57 2026] WARNING: CPU: 11 PID: 3275 at drivers/hv/dxgkrnl/dxgvmbus.c:3095 dxgvmb_send_wait_sync_object_gpu+0x271/0x290
+[Fri Sep 25 12:25:57 2026] Modules linked in: intel_rapl_msr intel_rapl_common kvm_intel kvm irqbypass sch_fq_codel autofs4 br_netfilter bridge stp llc ip_tables tun
+[Fri Sep 25 12:25:57 2026] CPU: 11 UID: 1000 PID: 3275 Comm: python Not tainted 6.18.33.2-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[Fri Sep 25 12:25:57 2026] RIP: 0010:dxgvmb_send_wait_sync_object_gpu+0x271/0x290
+[Fri Sep 25 12:25:57 2026] Code: a2 fe ff ff b8 ea ff ff ff eb 8d 31 c9 48 c7 c2 98 45 a8 a6 4c 89 ee 48 c7 c7 60 d3 9b a6 c6 05 44 72 6a 01 01 e8 cf a4 25 ff <0f> 0b 4c 8b 85 60 ff ff ff e9 9f fe ff ff e8 fc d3 31 00 66 66 2e
+[Fri Sep 25 12:25:57 2026] RSP: 0018:ffffcbe4ca027bc8 EFLAGS: 00010282
+[Fri Sep 25 12:25:57 2026] RAX: 0000000000000000 RBX: ffffcbe4c63f5038 RCX: 0000000000000027
+[Fri Sep 25 12:25:57 2026] RDX: ffff8ade202dcd08 RSI: 0000000000000001 RDI: ffff8ade202dcd00
+[Fri Sep 25 12:25:57 2026] RBP: ffffcbe4ca027c80 R08: 0000000000000000 R09: 0000000000000003
+[Fri Sep 25 12:25:57 2026] R10: ffffcbe4ca027a38 R11: ffffffffa7553708 R12: 0000000000000001
+[Fri Sep 25 12:25:57 2026] R13: 0000000000000004 R14: 0000000000000008 R15: 0000000000000008
+[Fri Sep 25 12:25:57 2026] FS:  000072c9e9f4e740(0000) GS:ffff8ade78687000(0000) knlGS:0000000000000000
+[Fri Sep 25 12:25:57 2026] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[Fri Sep 25 12:25:57 2026] CR2: 0000610fe975f000 CR3: 000000015db64002 CR4: 0000000000b72ef0
+[Fri Sep 25 12:25:57 2026] Call Trace:
+[Fri Sep 25 12:25:57 2026]  <TASK>
+[Fri Sep 25 12:25:57 2026]  dxgkio_submit_wait_to_hwqueue+0x133/0x2e0
+[Fri Sep 25 12:25:57 2026]  dxgk_ioctl+0x66/0x110
+[Fri Sep 25 12:25:57 2026]  dxgk_unlocked_ioctl+0x12/0x20
+[Fri Sep 25 12:25:57 2026]  __x64_sys_ioctl+0xa1/0xf0
+[Fri Sep 25 12:25:57 2026]  ? exit_to_user_mode_loop+0xc4/0x100
+[Fri Sep 25 12:25:57 2026]  x64_sys_call+0x102c/0x20f0
+[Fri Sep 25 12:25:57 2026]  do_syscall_64+0x73/0x990
+[Fri Sep 25 12:25:57 2026]  ? dxgk_ioctl+0x66/0x110
+[Fri Sep 25 12:25:57 2026]  ? exit_to_user_mode_loop+0xc4/0x100
+[Fri Sep 25 12:25:57 2026]  ? do_syscall_64+0x28a/0x990
+[Fri Sep 25 12:25:57 2026]  ? count_memcg_events+0xbd/0x170
+[Fri Sep 25 12:25:57 2026]  ? handle_mm_fault+0xc3/0x2c0
+[Fri Sep 25 12:25:57 2026]  ? do_user_addr_fault+0x179/0x710
+[Fri Sep 25 12:25:57 2026]  ? irqentry_exit+0x3f/0x50
+[Fri Sep 25 12:25:57 2026]  ? exc_page_fault+0x7f/0x170
+[Fri Sep 25 12:25:57 2026]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+[Fri Sep 25 12:25:57 2026] RIP: 0033:0x72c9e9d32a7d
+[Fri Sep 25 12:25:57 2026] Code: 04 25 28 00 00 00 48 89 45 c8 31 c0 48 8d 45 10 c7 45 b0 10 00 00 00 48 89 45 b8 48 8d 45 d0 48 89 45 c0 b8 10 00 00 00 0f 05 <89> c2 3d 00 f0 ff ff 77 1a 48 8b 45 c8 64 48 2b 04 25 28 00 00 00
+[Fri Sep 25 12:25:57 2026] RSP: 002b:00007ffeb07c1760 EFLAGS: 00000246 ORIG_RAX: 0000000000000010
+[Fri Sep 25 12:25:57 2026] RAX: ffffffffffffffda RBX: 0000000000000001 RCX: 000072c9e9d32a7d
+[Fri Sep 25 12:25:57 2026] RDX: 00007ffeb07c17f0 RSI: 00000000c0184736 RDI: 0000000000000003
+[Fri Sep 25 12:25:57 2026] RBP: 00007ffeb07c17b0 R08: 0000000000000001 R09: 00007ffeb07c1878
+[Fri Sep 25 12:25:57 2026] R10: 000000000000004c R11: 0000000000000246 R12: 0000610fe9494920
+[Fri Sep 25 12:25:57 2026] R13: 0000610fe94a3dc0 R14: 0000610fe94a7c10 R15: 0000610fe6e56d40
+[Fri Sep 25 12:25:57 2026]  </TASK>
+[Fri Sep 25 12:25:57 2026] ---[ end trace 0000000000000000 ]---
+[Fri Sep 25 12:27:07 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 12:31:33 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 12:37:09 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 12:47:16 2026] mini_init (226): drop_caches: 1
+[Fri Sep 25 12:50:41 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 13:00:46 2026] mini_init (226): drop_caches: 1
+[Fri Sep 25 13:05:16 2026] mini_init (226): drop_caches: 1
+[Fri Sep 25 13:09:16 2026] mini_init (226): drop_caches: 1
+[Fri Sep 25 13:23:11 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 13:34:46 2026] mini_init (226): drop_caches: 1
+[Fri Sep 25 13:50:24 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 18:13:00 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 18:14:03 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 18:15:01 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 18:25:17 2026] mini_init (226): drop_caches: 1
+[Fri Sep 25 22:14:44 2026] mini_init (226): drop_caches: 1
+[Fri Sep 25 22:20:44 2026] mini_init (226): drop_caches: 1
+[Fri Sep 25 22:37:14 2026] mini_init (226): drop_caches: 1
+[Fri Sep 25 22:38:42 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 22:42:49 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:20:13 2026] pt_autograd_0[30118]: segfault at ffffffffffffff85 ip 00007f357d2a6aef sp 00007f35023ea308 error 7 in libtorch_cpu.so[5ea6aef,7f3578438000+11104000] likely on CPU 2 (core 1, socket 0)
+[Fri Sep 25 23:20:13 2026] Code: 8b 56 10 48 85 c0 74 22 48 39 d0 75 12 48 8b 07 48 39 06 75 0a 48 8b 47 08 48 39 46 08 74 1c 31 c0 c3 66 0f 1f 84 00 00 00 00 <00> 48 85 d2 0f 94 c0 c3 66 0f 1f 84 00 00 00 00 00 8b 46 18 39 47
+[Fri Sep 25 23:20:13 2026] python3.11: pt_autograd_0: potentially unexpected fatal signal 11.
+[Fri Sep 25 23:20:13 2026] CPU: 2 UID: 1000 PID: 30118 Comm: pt_autograd_0 Tainted: G        W           6.18.33.2-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[Fri Sep 25 23:20:13 2026] Tainted: [W]=WARN
+[Fri Sep 25 23:20:13 2026] RIP: 0033:0x7f357d2a6aef
+[Fri Sep 25 23:20:13 2026] Code: 8b 56 10 48 85 c0 74 22 48 39 d0 75 12 48 8b 07 48 39 06 75 0a 48 8b 47 08 48 39 46 08 74 1c 31 c0 c3 66 0f 1f 84 00 00 00 00 <00> 48 85 d2 0f 94 c0 c3 66 0f 1f 84 00 00 00 00 00 8b 46 18 39 47
+[Fri Sep 25 23:20:13 2026] RSP: 002b:00007f35023ea308 EFLAGS: 00010246
+[Fri Sep 25 23:20:13 2026] RAX: 0000000000000000 RBX: 00007f2dcc86d6d0 RCX: 00007f2a3e48d62d
+[Fri Sep 25 23:20:13 2026] RDX: 0000000000000000 RSI: 00007f35023ea440 RDI: 00007f35023ea400
+[Fri Sep 25 23:20:13 2026] RBP: 00007f35023ea640 R08: 00000000000000a0 R09: dfce06d07e3c58ed
+[Fri Sep 25 23:20:13 2026] R10: 00000000000000a5 R11: 0000000000000000 R12: 0000000000000090
+[Fri Sep 25 23:20:13 2026] R13: 00007f35023ea3e7 R14: 0000000000000000 R15: 00007f2dcc941e40
+[Fri Sep 25 23:20:13 2026] FS:  00007f35023ec6c0 GS:  0000000000000000
+[Fri Sep 25 23:23:50 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:23:51 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:23:52 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:23:53 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:23:54 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:23:55 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:23:56 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:23:57 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:23:58 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:23:59 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:00 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:01 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:02 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:03 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:04 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:05 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:06 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:07 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:08 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:09 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:10 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:12 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:13 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:14 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:15 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:16 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:17 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:18 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:19 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:20 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:21 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:22 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:23 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:24 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:25 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:26 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:27 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:28 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:29 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:30 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:31 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:32 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:34 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:35 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:36 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:37 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:38 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:39 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:40 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:41 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:42 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:43 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:44 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:45 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:46 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:47 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:48 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:49 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:50 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:51 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:52 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:53 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:54 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:56 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:57 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:58 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:24:59 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:00 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:01 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:02 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:03 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:04 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:05 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:06 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:07 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:08 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:09 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:10 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:11 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:12 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:13 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:14 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:15 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:16 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:18 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:19 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:20 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:21 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:22 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:23 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:24 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:25 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:26 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:27 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:28 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:29 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:30 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:31 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:32 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:33 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:34 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:35 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:36 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:38 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:39 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:40 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:41 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:42 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:43 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[Fri Sep 25 23:25:44 2026] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
