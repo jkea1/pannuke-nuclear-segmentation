@@ -1,3 +1,11 @@
+### Research Manuscript
+
+**Dead Nuclei Classification in HoVer-Net: Failure Analysis and Performance Improvement**
+
+This manuscript was prepared to investigate the causes of dead nuclei classification failure observed during the experiments and explore ways to improve classification performance.
+
+[Read the manuscript (PDF)](/writing_sample.pdf)
+
 ### Project Goal
 Develop a **HoVer-Net-based model** for **nuclei instance segmentation and classification** on the PanNuke dataset. The model aims to detect individual nuclei, separate touching nuclei, and classify each nucleus into its corresponding cell type.
 
